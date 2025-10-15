@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributos em Formulários</title>
+    <link rel="shortcut icon" href="https://i.postimg.cc/YCk1KfM8/form-favicon.png" type="image/png">
+</head>
+<body>
+
+    <h1>Exemplos dos principais atributos usados em formulários HTML</h1>
+
+    <p>Atributo value nos inputs</p>
+    <input type="text" value="Digite aqui seu nome">
+
+    <br><br>
+
+    <p>Atributo required</p>
+    <form>
+        <input type="email" placeholder="Seu e-mail" required>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <br><br>
+
+    <p>Atributos min, max, maxlength, pattern (validação básica)</p>
+    
+    <!-- Número mínimo e máximo -->
+    <input type="number" min="1" max="10">
+
+    <!-- Número máximo de caracteres -->
+    <input type="text" maxlength="5" placeholder="Máx. 5 letras">
+
+    <!-- Padrão (regex) - só aceita 3 letras maiúsculas -->
+    <input type="text" pattern="[A-Z]{3}" title="Digite 3 letras maiúsculas (ex: ABC)">
+
+    <br><br>
+
+    <p>Atributo autofocus</p>
+    <input type="text" placeholder="Digite seu nome" autofocus>
+
+    <br><br>
+
+    <p>Atributo autocomplete</p>
+
+    <form autocomplete="off">
+        <input type="email" placeholder="E-mail">
+    </form>
+
+    <br><br>
+
+    <input type="email" autocomplete="email">
+    <input type="tel" autocomplete="tel">
+
+    <br><br>
+
+    <p>Agrupamento com as tags fieldset e legend</p>
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <label>Nome: <input type="text" required></label>
+            <label>Idade: <input type="number" min="0"></label>
+        </fieldset>
+    </form>
+
+    <br><br>
+
+    <p>inputs desabilitados (disabled) ou somente leitura (readonly)</p>
+    <input type="text" value="Bloqueado" disabled>
+    <input type="text" value="Somente leitura" readonly>
+
+</body>
+</html>
